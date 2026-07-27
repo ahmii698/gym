@@ -1,0 +1,36 @@
+.attendance-chart {
+  padding: 22px;
+  flex: 1;
+  min-width: 240px;
+}
+
+.attendance-title {
+  font-size: 15.5px;
+  color: var(--color-text-primary);
+}
+
+.attendance-sub {
+  font-size: 11.5px;
+  color: var(--color-text-muted);
+  margin-top: 3px;
+  margin-bottom: 6px;
+}
+
+.attendance-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+  font-size: 12px;
+}
+
+.attendance-footer span:first-child {
+  color: var(--color-text-muted);
+}
+
+.attendance-footer-value {
+  color: var(--color-gold-light);
+  font-weight: 600;
+}

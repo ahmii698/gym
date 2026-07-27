@@ -1,0 +1,72 @@
+.donut-card {
+  padding: 22px;
+  flex: 1;
+  min-width: 240px;
+}
+
+.donut-title {
+  font-size: 15.5px;
+  color: var(--color-text-primary);
+}
+
+.donut-sub {
+  font-size: 11.5px;
+  color: var(--color-text-muted);
+  margin-top: 3px;
+  margin-bottom: 6px;
+}
+
+.donut-chart-wrap {
+  position: relative;
+}
+
+.donut-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.donut-center-value {
+  font-size: 22px;
+  font-family: var(--font-display);
+  color: var(--color-text-primary);
+}
+
+.donut-center-label {
+  font-size: 10.5px;
+  color: var(--color-text-muted);
+}
+
+.donut-legend {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.donut-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+}
+
+.donut-legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.donut-legend-name {
+  color: var(--color-text-secondary);
+  flex: 1;
+}
+
+.donut-legend-value {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}

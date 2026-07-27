@@ -1,0 +1,77 @@
+.revenue-chart {
+  padding: 22px 22px 8px;
+  flex: 1.6;
+  min-width: 340px;
+}
+
+.revenue-chart-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.revenue-chart-title {
+  font-size: 15.5px;
+  color: var(--color-text-primary);
+}
+
+.revenue-chart-sub {
+  font-size: 11.5px;
+  color: var(--color-text-muted);
+  margin-top: 3px;
+}
+
+.revenue-chart-legend {
+  display: flex;
+  gap: 14px;
+  font-size: 11.5px;
+  color: var(--color-text-secondary);
+}
+
+.revenue-chart-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-gold {
+  background: var(--color-gold);
+}
+
+.dot-muted {
+  background: var(--color-text-muted);
+}
+
+/* tooltip shared styling */
+.chart-tooltip {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  box-shadow: var(--shadow-card);
+}
+
+.chart-tooltip-label {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-bottom: 4px;
+}
+
+.chart-tooltip-revenue {
+  font-size: 12.5px;
+  color: var(--color-gold-light);
+  font-weight: 600;
+}
+
+.chart-tooltip-expenses {
+  font-size: 12.5px;
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,113 @@
+.payments-card {
+  padding: 22px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.payments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.payments-title {
+  font-size: 15.5px;
+  color: var(--color-text-primary);
+}
+
+.payments-view-all {
+  background: transparent;
+  color: var(--color-gold-light);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.payments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.payment-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.payment-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  color: var(--color-gold-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.payment-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.payment-name {
+  font-size: 13px;
+  color: var(--color-text-primary);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.payment-plan {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.payment-amount-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: 10px;
+}
+
+.payment-amount {
+  font-size: 12.5px;
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.payment-date {
+  font-size: 10.5px;
+  color: var(--color-text-muted);
+}
+
+.payment-badge {
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.badge-paid {
+  color: var(--color-success);
+  background: var(--color-success-bg);
+}
+
+.badge-pending {
+  color: var(--color-info);
+  background: var(--color-info-bg);
+}
+
+.badge-overdue {
+  color: var(--color-danger);
+  background: var(--color-danger-bg);
+}

@@ -1,0 +1,84 @@
+.expiring-card {
+  padding: 22px;
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.expiring-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.expiring-title {
+  font-size: 15.5px;
+  color: var(--color-text-primary);
+}
+
+.expiring-sub {
+  font-size: 11.5px;
+  color: var(--color-text-muted);
+  margin-top: 3px;
+  margin-bottom: 14px;
+}
+
+.expiring-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.expiring-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--color-surface-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+.expiring-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.expiring-name {
+  font-size: 12.5px;
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.expiring-plan {
+  font-size: 10.5px;
+  color: var(--color-text-muted);
+}
+
+.expiring-days {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-danger);
+  background: var(--color-danger-bg);
+  padding: 3px 9px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.expiring-remind-btn {
+  margin-top: 16px;
+  width: 100%;
+  padding: 11px;
+  background: linear-gradient(135deg, var(--color-gold-light), var(--color-gold-dark));
+  color: #0a0a0d;
+  font-size: 12.5px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  transition: opacity 0.15s ease;
+}
+
+.expiring-remind-btn:hover {
+  opacity: 0.88;
+}

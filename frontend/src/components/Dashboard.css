@@ -1,0 +1,22 @@
+.dashboard {
+  padding: 24px 28px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-row {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+  .dashboard {
+    padding: 18px;
+  }
+}

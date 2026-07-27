@@ -1,0 +1,20 @@
+.growth-chart {
+  padding: 22px 22px 8px;
+  flex: 1.6;
+  min-width: 340px;
+}
+
+.growth-chart-header {
+  margin-bottom: 14px;
+}
+
+.growth-chart-title {
+  font-size: 15.5px;
+  color: var(--color-text-primary);
+}
+
+.growth-chart-sub {
+  font-size: 11.5px;
+  color: var(--color-text-muted);
+  margin-top: 3px;
+}
